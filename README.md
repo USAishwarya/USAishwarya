@@ -38,6 +38,14 @@ I am a results-driven Python developer with a strong foundation in OOP, data pro
 
 **Repo:** https://github.com/USAishwarya/Face_Recognition
 
+### Face Detection  
+**Tech:** Python, OpenCV (Haar cascades / CNN), NumPy  
+- Real-time face detection with webcam and image-folder support.  
+- Includes pre-processing, bounding-box visualization, and optional face crop/save for downstream tasks (recognition / dataset creation).  
+- Easy-to-run scripts and an example `requirements.txt` for quick setup.  
+
+**Repo:** https://github.com/USAishwarya/Face_Dectect
+
 ### IoT-Based Energy Monitoring System (Mini Project)  
 **Tech:** Arduino UNO, ESP8266, ASP.NET, MS Access  
 - Smart home energy monitoring with remote device control.  
